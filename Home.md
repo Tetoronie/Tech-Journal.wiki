@@ -1,4 +1,4 @@
-# Chris' Network Design Tech Journal
+# Chris' Tech Journal
 
 ## Course Journals
 
