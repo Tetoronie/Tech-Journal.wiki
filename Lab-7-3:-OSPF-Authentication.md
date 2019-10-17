@@ -1,4 +1,4 @@
-## Enable MD5 authentication
+## Enable MD5 Authentication
 For each interface in OSPF area
 * interface [interface]
 * ip ospf message-digest-key 1 md5 [password]
@@ -8,3 +8,11 @@ For each interface in OSPF area
 Show OSPF configuration
 * sh ip ospf int [interface]
 * Look for: "Message digest authentication enabled, youngest key id is 1"
+
+
+## Enable Plain Text Authentication
+For each interface in OSPF area
+* interface [interface]
+* ip ospf authentication-key [password]
+* router ospf [instance number]
+* area [area number] authentication
