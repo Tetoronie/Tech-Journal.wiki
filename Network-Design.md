@@ -5,3 +5,7 @@
 ## [[Lab 5-1: Static NAT]]
 
 ## [[Lab 5-2: NAT PAT]]
+
+## [[Lab 6: OSPF Setup]]
+
+## [[Lab 7-3: OSPF Authentication]]
