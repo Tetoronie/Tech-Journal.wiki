@@ -2,8 +2,7 @@
 For each interface in OSPF area
 * interface [interface]
 * ip ospf message-digest-key 1 md5 [password]
-* router ospf [instance number]
-* area [area number] authentication message-digest
+* ip ospf authentication message-digest
 
 
 
