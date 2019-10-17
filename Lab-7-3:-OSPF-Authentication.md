@@ -5,9 +5,6 @@ For each interface in OSPF area
 * router ospf [instance number]
 * area [area number] authentication message-digest
 
-Show OSPF configuration
-* sh ip ospf int [interface]
-* Look for: "Message digest authentication enabled, youngest key id is 1"
 
 
 ## Enable Plain Text Authentication
@@ -16,3 +13,11 @@ For each interface in OSPF area
 * ip ospf authentication-key [password]
 * router ospf [instance number]
 * area [area number] authentication
+
+## Verification
+
+Show OSPF configuration
+* sh ip ospf int [interface]
+* Look for: "Message digest authentication enabled, youngest key id is 1"
+
+Show OSPF routes
