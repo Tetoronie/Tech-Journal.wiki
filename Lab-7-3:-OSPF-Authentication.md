@@ -15,7 +15,7 @@ For each interface in OSPF area
 
 Show OSPF configuration
 * sh ip ospf int [interface]
-** Look for: "Message digest authentication enabled, youngest key id is 1"
+   * Look for: "Message digest authentication enabled, youngest key id is 1"
 
 Show OSPF routes
 * sh ip ospf database
