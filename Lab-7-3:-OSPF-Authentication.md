@@ -19,4 +19,4 @@ Show OSPF configuration
 
 Show OSPF routes
 * sh ip ospf database
-** Shows working routes
+   * Shows working routes
