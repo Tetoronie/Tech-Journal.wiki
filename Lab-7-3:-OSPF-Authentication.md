@@ -10,13 +10,13 @@ For each interface in OSPF area
 For each interface in OSPF area
 * interface [interface]
 * ip ospf authentication-key [password]
-* router ospf [instance number]
-* area [area number] authentication
 
 ## Verification
 
 Show OSPF configuration
 * sh ip ospf int [interface]
-* Look for: "Message digest authentication enabled, youngest key id is 1"
+** Look for: "Message digest authentication enabled, youngest key id is 1"
 
 Show OSPF routes
+* sh ip ospf database
+** Shows working routes
