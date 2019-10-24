@@ -10,3 +10,9 @@
 * switchport access vlan x: Defines the VLAN for interfaces currently being configured.
 * switchport mode trunk: Switches the current interfaces to a trunk port.
 * switchport trunk allowed vlan [add/remove/except/all] [x,y,z]: Allows or removes list of VLANs on trunk port
+
+## Setup IP Routing on multi-layer switch
+* configure terminal
+* IP routing
+* interface Vlan[x]
+* ip address [IP address] [subnet mask]
