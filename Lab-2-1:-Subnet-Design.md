@@ -16,3 +16,8 @@
 * IP routing
 * interface Vlan[x]
 * ip address [IP address] [subnet mask]
+
+
+## Router Default Route
+* configure terminal
+* ip route 0.0.0.0 0.0.0.0 [next hop IP]
