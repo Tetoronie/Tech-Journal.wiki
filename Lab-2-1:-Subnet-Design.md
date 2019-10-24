@@ -1,4 +1,4 @@
-# Cisco Switch/Router commands:
+# Cisco Switch/Router Commands:
 ## General
 * enable: Enter Privileged Execution mode
 * configure terminal: Enter global configuration mode
