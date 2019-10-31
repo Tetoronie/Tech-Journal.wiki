@@ -28,3 +28,13 @@
 * Restart rsyslog and haproxy
 
 ## Enable Health Checks
+* Edit /etc/haproxy/haproxy.cfg
+* In the backend section, add _check_ after the server definitions:
+   * server server1 [server1 IP]:80 **_check_**
+   * server server2 [server2 IP]:80 **_check_**
+* Save file and restart haproxy
+
+## Enable HTTPD checks
+* under "backend web_servers" add:
+   * option httpchk METHOD URL Protocol\r\nHost:any_domain_name
+   * Example: httpchk HEAD /index.html HTTP/1.1\r\nHost:server1
