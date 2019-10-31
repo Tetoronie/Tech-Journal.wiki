@@ -26,3 +26,5 @@
 * Add to line 55:
    * _local2.*_                                    _/var/log/haproxy.log_
 * Restart rsyslog and haproxy
+
+## Enable Health Checks
