@@ -11,3 +11,5 @@
 ## [[Lab 7-3: OSPF Authentication]]
 
 ## [[Lab 8-3/2: BGP Setup]]
+
+## [[Lab 9: HAProxy Load Balancer]]
