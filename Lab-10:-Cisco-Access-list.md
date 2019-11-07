@@ -16,5 +16,7 @@
 * ip access-list extended [name]
 * Rules:
    * deny tcp [Source Network IP] [Wildcard Mask] [Destination Network IP] eq [port number]
+   * deny ip [Source Network IP] [Wildcard Mask] [Destination Network IP]
    * deny tcp host [Source IP] host [Destination IP] eq [port number]
+   * deny ip host [Source IP] host [Destination IP]
    * permit ip any any
