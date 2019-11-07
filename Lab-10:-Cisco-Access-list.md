@@ -20,3 +20,7 @@
    * deny tcp host [Source IP] host [Destination IP] eq [port number]
    * deny ip host [Source IP] host [Destination IP]
    * permit ip any any
+   * permit tcp any any eq [port number]
+
+## Viewing access-list
+* show access-list
