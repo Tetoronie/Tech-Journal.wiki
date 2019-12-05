@@ -1,16 +1,16 @@
 # Cisco Command line
 ## Assign IPv6 prefix
 * From global config mode:
-* ipv6 general-prefix {name or word} x:x:x:x::/64
+* ipv6 general-prefix {name or word} n:n:n:n::/64
 ## Assign IPv6 address to interface
 * interface {interface}
-* ipv6 address {selected prefix word} ::x:x:x:x/64
+* ipv6 address {selected prefix word} ::n:n:n:n/64
 ## Enable IPv6 Local routing
 * From global config mode:
 * ipv6 unicast-routing
 ## Assign address using EUI-64 (alternative to setting address manually)
 * interface {interface}
-* ipv6 address x:x:x:x::/64 eui-64
+* ipv6 address n:n:n:n::/64 eui-64
 ## Autoconfigure address on interface
 * interface {interface}
 * ipv6 address autoconfig
