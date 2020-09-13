@@ -30,7 +30,7 @@
 ### Testing sudoers and alias configuration
 * ![](https://github.com/Tetoronie/Tech-Journal/blob/master/SEC-300-week2%20-6.1.PNG)
 * Mailadmin Laura stopping and starting the mailserver(postfix)
-* ![](https://github.com/Tetoronie/Tech-Journal/blob/master/SEC-300-week2%20-6.2.PNG)
+*![](https://github.com/Tetoronie/Tech-Journal/blob/master/SEC-300-week2%20-6.2.PNG)
 * Webadmin Joe restarting, stopping and starting apache and also not allowed to stop the mailserver
 * ![](https://github.com/Tetoronie/Tech-Journal/blob/master/SEC-300-week2%20-6.3.PNG)
 * Poweruser Tracy adding a user and modifying password with _chage_
