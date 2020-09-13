@@ -46,4 +46,4 @@
 
 
 ### Full Sudo File
-[Sudo File](https://github.com/Tetoronie/Tech-Journal/blob/master/sudo.txt)
+* [Sudo File](https://github.com/Tetoronie/Tech-Journal/blob/master/sudo.txt)
