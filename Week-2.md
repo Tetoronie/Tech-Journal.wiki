@@ -17,9 +17,13 @@
 * adds all three users
 * _passwd Joe_
 * add a password to the user; done for all three users
+![Users Added](https://drive.google.com/file/d/1d5SZjFNKZY0Noe2pVoBGQqfG578yQXfa/view?usp=sharing)
 
 ### Update sudo to create MAILADMIN, WEBADMIN, POWERUSER user alias and MANAGEMAIL, MANAGEWEB, WEBSOCKETS command alias
 * _User_Alias MAILADMIN = Linda_
 * _Cmnd_Alias MANAGEMAIL = _
 * creates a user alias or command alias; repeat for each needed alias
 
+
+
+[https://drive.google.com/file/d/1_zQG_elElEUuceNbe_RFLGZo39tNqJ9p/view?usp=sharing](Sudo File)
