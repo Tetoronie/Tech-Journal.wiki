@@ -35,4 +35,9 @@
 * ![](https://github.com/Tetoronie/Tech-Journal/blob/master/SEC-300-week2%20-6.3.PNG)
 * Poweruser Tracy adding a user and modifying password with _chage_
 
+### Running a Logwatch report
+* _logwatch --detail high_
+* Produces a report with high detail; other levels are _med_ or _low_
+*![](https://github.com/Tetoronie/Tech-Journal/blob/master/SEC-300-week2%20-7.PNG)
+
 [Sudo File](https://github.com/Tetoronie/Tech-Journal/blob/master/sudo.txt)
