@@ -3,10 +3,12 @@
 ### Add a Firewall rule for port 80 incoming UFW
 * _ufw allow 80_
 * allows all traffic on port 80
+![](https://github.com/Tetoronie/Tech-Journal/blob/master/SEC-300-week2%20-1.PNG)
 
 ###  Deny the IP address 192.168.6.70 from accessing your host using ufw
 * _ufw deny from 192.168.6.70_
 * denies traffic from the specific IP address
+![](https://github.com/Tetoronie/Tech-Journal/blob/master/SEC-300-week2%20-2.PNG)
 
 ### Install Logwatch and postfix
 * _apt install logwatch_
@@ -23,6 +25,7 @@
 * _User_Alias MAILADMIN = Linda_
 * _Cmnd_Alias MANAGEMAIL = _
 * creates a user alias or command alias; repeat for each needed alias
+![Portion of Sudoers file](https://github.com/Tetoronie/Tech-Journal/blob/master/SEC-300-week2%20-5.PNG)
 
 
 
