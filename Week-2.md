@@ -38,6 +38,10 @@
 ### Running a Logwatch report
 * _logwatch --detail high_
 * Produces a report with high detail; other levels are _med_ or _low_
-*![](https://github.com/Tetoronie/Tech-Journal/blob/master/SEC-300-week2%20-7.PNG)
+* ![](https://github.com/Tetoronie/Tech-Journal/blob/master/SEC-300-week2%20-7.PNG)
+
+### Email a Logwatch report
+*_logwatch --detail high --mailto [email]_
+* Sends the report directly to the specified email
 
 [Sudo File](https://github.com/Tetoronie/Tech-Journal/blob/master/sudo.txt)
