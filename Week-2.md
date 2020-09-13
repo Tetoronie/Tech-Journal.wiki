@@ -44,4 +44,6 @@
 * _logwatch --detail high --mailto [email]_
 * Sends the report directly to the specified email
 
+
+### Full Sudo File
 [Sudo File](https://github.com/Tetoronie/Tech-Journal/blob/master/sudo.txt)
