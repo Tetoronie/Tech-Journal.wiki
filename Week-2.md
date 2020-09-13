@@ -26,4 +26,4 @@
 
 
 
-[https://drive.google.com/file/d/1_zQG_elElEUuceNbe_RFLGZo39tNqJ9p/view?usp=sharing](Sudo File)
+[https://github.com/Tetoronie/Tech-Journal/blob/master/sudo.txt](Sudo File)
