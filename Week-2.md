@@ -23,7 +23,7 @@
 
 ### Update sudo to create MAILADMIN, WEBADMIN, POWERUSER user alias and MANAGEMAIL, MANAGEWEB, WEBSOCKETS command alias
 * _User_Alias MAILADMIN = Linda_
-* _Cmnd_Alias MANAGEMAIL = _
+* _Cmnd_Alias MANAGEMAIL = /bin/systemctl restart postfix_
 * creates a user alias or command alias; repeat for each needed alias
 * ![Portion of Sudoers file](https://github.com/Tetoronie/Tech-Journal/blob/master/SEC-300-week2%20-5.PNG)
 
