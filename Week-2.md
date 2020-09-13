@@ -17,7 +17,7 @@
 * adds all three users
 * _passwd Joe_
 * add a password to the user; done for all three users
-![Users Added](https://drive.google.com/file/d/1d5SZjFNKZY0Noe2pVoBGQqfG578yQXfa/view?usp=sharing)
+![Users Added](https://github.com/Tetoronie/Tech-Journal/blob/master/SEC-300-week2%20-4.PNG)
 
 ### Update sudo to create MAILADMIN, WEBADMIN, POWERUSER user alias and MANAGEMAIL, MANAGEWEB, WEBSOCKETS command alias
 * _User_Alias MAILADMIN = Linda_
