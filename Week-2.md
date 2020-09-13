@@ -41,7 +41,7 @@
 * ![](https://github.com/Tetoronie/Tech-Journal/blob/master/SEC-300-week2%20-7.PNG)
 
 ### Email a Logwatch report
-*_logwatch --detail high --mailto [email]_
+* _logwatch --detail high --mailto [email]_
 * Sends the report directly to the specified email
 
 [Sudo File](https://github.com/Tetoronie/Tech-Journal/blob/master/sudo.txt)
