@@ -4,4 +4,4 @@
 
  * [[Network Design]]
 
- * [[Linux & Windows Hardening]]
+ * [Linux & Windows Hardening](https://github.com/Tetoronie/Tech-Journal/wiki/Linux-&-Windows-Hardening)
