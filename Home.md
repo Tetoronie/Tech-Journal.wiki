@@ -4,4 +4,4 @@
 
  * [[Network Design]]
 
- * [[Linux Hardening]]
+ * [[Linux & Windows Hardening]]
