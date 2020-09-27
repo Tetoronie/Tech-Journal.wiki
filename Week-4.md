@@ -1,4 +1,4 @@
-## Using Windows Applocker to restrict unauthorized programs
+## Using Windows AppLocker to restrict unauthorized programs
 
 * Windows Applocker lets the system admin prevent unknown executables, dlls, installers and scripts from being run.
 * Open Windows local security policy and navigate to "Application Control Protocols" then "AppLocker"
