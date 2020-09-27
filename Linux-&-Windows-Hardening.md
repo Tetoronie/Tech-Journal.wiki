@@ -1,4 +1,4 @@
-# Linux Hardening
+# Linux & Windows Hardening
 
 ## [[Week 2]]
 
