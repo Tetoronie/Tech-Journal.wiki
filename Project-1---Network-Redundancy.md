@@ -22,6 +22,7 @@ One router is elected a master and grabs the virtual address and lower priority 
 **WAN:**
 Virtual address: 10.0.17.78/24
 Master: VyOS1
+
 **LAN:**
 Virtual address: 10.0.5.4/24
 Master: VyOS1
