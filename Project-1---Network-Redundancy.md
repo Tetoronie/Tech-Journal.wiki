@@ -17,3 +17,11 @@ One router is elected a master and grabs the virtual address and lower priority 
 * set high-availability vrrp group [GroupName] virtual-address [address]
 * set high-availability vrrp group [GroupName] priority [1 to 255]
 * * sets priority of which router becomes the master, higher numbers take priority first
+
+### Config
+**WAN:**
+Virtual address: 10.0.17.78/24
+Master: VyOS1
+**LAN:**
+Virtual address: 10.0.5.4/24
+Master: VyOS1
