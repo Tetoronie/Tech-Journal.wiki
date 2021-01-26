@@ -21,8 +21,12 @@ One router is elected a master and grabs the virtual address and lower priority 
 ### Config
 **WAN:**
 * Virtual address: 10.0.17.78/24
+* Group: wangroup8
+* VRID: 158
 * Master: VyOS1
 
 **LAN:**
 * Virtual address: 10.0.5.4/24
+* Group: langroup1
+* VRID: 10
 * Master: VyOS1
