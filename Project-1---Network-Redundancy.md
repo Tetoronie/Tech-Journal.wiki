@@ -9,3 +9,9 @@ Configure:
 * * port forward http to web01 on LAN
 * * Port forward ssh to web01 on LAN, augmented with MFA and no root SSH
 * redundant gateway for LAN
+
+## VyOS high-availbility redundancy/VRRP
+One router is elected a master and grabs the virtual address and lower priority routers become backups. The master sends keep alive packets to backups, and if it stops the backup router will take over.
+* set high-availability vrrp group [GroupName] vrid [id]
+* set high-availability vrrp group [GroupName] interface [interface]
+* set high-availability vrrp group [GroupName] virtual-address [address]
