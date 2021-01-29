@@ -1,1 +1,1 @@
-* [[Lap Setup]]
+* [[Lab Setup]]
