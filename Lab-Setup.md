@@ -7,3 +7,11 @@
 * Created port group "Nested-LAN" attach to "Nested-LAN" vSwitch
 * Rename "VM Network" port group to "cyber" 
 * Upload VyOS, Linux and Windows isos to datastore
+
+## VyOS / FW01 configuration
+* **Set Interfaces:**
+* set interfaces ethernet [eth0/eth1] address [ip address]
+* **Configure NAT:**
+* set nat _source_ rule _10_ outbound-interface _eth0_
+* set nat _source_ rule _10_ _source_ address [LAN ip]
+* set nat _source_ rule _10_ translation address masquerade
