@@ -35,3 +35,12 @@
 * set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet [Subnet] lease [Lease time]
 * set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet [Subnet] range POOL1 start [IP range start]
 * set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet [Subnet] range POOL1 stop [IP range end]
+
+
+## Journal
+* **1/29/21:**
+* Uploaded vyos, vcas, xubuntu, windows server ISO to ESXI datastore
+* Deployed FW01 and configured interfaces, dns, and NAT
+* Deployed MGM01 xubuntu, added named user
+* Deployed Windows server AD01, installed and promoted to Domain Controller
+* Deployed 3 Nested ESXI servers from OVA, configured networking and datastores on each
