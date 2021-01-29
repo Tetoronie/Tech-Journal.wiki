@@ -16,3 +16,9 @@
 * set nat _source_ rule _10_ outbound-interface _eth0_
 * set nat _source_ rule _10_ _source_ address [LAN ip]
 * set nat _source_ rule _10_ translation address masquerade
+
+**Configure DNS:**
+* set system name-server [DNS server IP]
+* set service dns forwarding allow-from [LAN network ID]
+* set service dns forwarding listen-address [LAN IP]
+* set service dns forwarding system
