@@ -25,3 +25,13 @@
 * set service dns forwarding allow-from [LAN network ID]
 * set service dns forwarding listen-address [LAN IP]
 * set service dns forwarding system
+
+**Configure DHCP:**
+* set service dhcp-server global-parameters 'local-address 10.0.17.2;'
+* set service dhcp-server shared-network-name [DHCPPOOLNAME] authoritative
+* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet 10.0.17.0/24 default-router '[Router LAN IP]'
+* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet 10.0.17.0/24 dns-server '[DNS server or forwarder IP]'
+* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet 10.0.17.0/24 domain-name '[domain name]'
+* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet 10.0.17.0/24 lease '[Lease time]'
+* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet 10.0.17.0/24 range POOL1 start '[IP range start]'
+* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet 10.0.17.0/24 range POOL1 stop '[IP range end]'
