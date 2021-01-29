@@ -29,9 +29,9 @@
 **Configure DHCP:**
 * set service dhcp-server global-parameters 'local-address 10.0.17.2;'
 * set service dhcp-server shared-network-name [DHCPPOOLNAME] authoritative
-* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet [Subnet] default-router '[Router LAN IP]'
-* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet [Subnet] dns-server '[DNS server or forwarder IP]'
-* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet [Subnet] domain-name '[domain name]'
-* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet [Subnet] lease '[Lease time]'
-* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet [Subnet] range POOL1 start '[IP range start]'
-* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet [Subnet] range POOL1 stop '[IP range end]'
+* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet [Subnet] default-router [Router LAN IP]
+* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet [Subnet] dns-server [DNS server or forwarder IP]
+* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet [Subnet] domain-name [domain name]
+* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet [Subnet] lease [Lease time]
+* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet [Subnet] range POOL1 start [IP range start]
+* set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet [Subnet] range POOL1 stop [IP range end]
