@@ -17,6 +17,9 @@
 * set nat _source_ rule _10_ _source_ address [LAN ip]
 * set nat _source_ rule _10_ translation address masquerade
 
+**Set Hostname:**
+* set system host-name [Hostname]
+
 **Configure DNS:**
 * set system name-server [DNS server IP]
 * set service dns forwarding allow-from [LAN network ID]
