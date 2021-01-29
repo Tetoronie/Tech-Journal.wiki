@@ -9,9 +9,9 @@
 * Upload VyOS, Linux and Windows isos to datastore
 
 ## VyOS / FW01 configuration
-* **Set Interfaces:**
+**Set Interfaces:**
 * set interfaces ethernet [eth0/eth1] address [ip address]
-* **Configure NAT:**
+**Configure NAT:**
 * set nat _source_ rule _10_ outbound-interface _eth0_
 * set nat _source_ rule _10_ _source_ address [LAN ip]
 * set nat _source_ rule _10_ translation address masquerade
