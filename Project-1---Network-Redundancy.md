@@ -31,4 +31,10 @@ One router is elected a master and grabs the virtual address and lower priority 
 * VRID: 10
 * Master: VyOS1
 
+**DMZ:**
+* Virtual address: 10.0.4.1/24
+* Group: dmzgroup1
+* VRID: 10
+* Master: VyOS1
+
 ### Interface Config
