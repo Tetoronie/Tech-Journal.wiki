@@ -47,3 +47,4 @@ One router is elected a master and grabs the virtual address and lower priority 
 * Initialize google authenticator with the command: google-authenticator
 * * It is best to do this over ssh otherwise the QR code generated may go off the screen, making it impossible to scan
 * Configure it as needed, responding 'y' or 'n' to its questions. I responded yes to the question of increasing the time-skew
+* edit and append the following to _/etc/pam.d/sshd_
