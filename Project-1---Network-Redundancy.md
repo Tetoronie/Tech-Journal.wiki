@@ -41,3 +41,9 @@ One router is elected a master and grabs the virtual address and lower priority 
 
 
 ### MFA on web01
+* install epel-release and google authenticator
+* sudo yum install epel-release
+* sudo yum install google-authenticator
+* Initialize google authenticator with the command: google-authenticator
+* * It is best to do this over ssh otherwise the QR code generated may go off the screen, making it impossible to scan
+* Configure it as needed, responding 'y' or 'n' to its questions. I responded yes to the question of increasing the time-skew
