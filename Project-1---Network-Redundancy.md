@@ -37,7 +37,29 @@ One router is elected a master and grabs the virtual address and lower priority 
 * VRID: 10
 * Master: VyOS1
 
-### Interface Config
+## NAT Config
+**Destination:**
+
+Rule 10: Port forward http to web01
+* Source address: 10.0.17.38/24
+* Destination port: 80/tcp
+* Translation address: 10.0.5.100
+* Inbound-interface: eth0
+
+Rule 20: Port forward ssh to web01
+* Source address: 10.0.17.38/24
+* Destination port: 22/tcp
+* Translation address: 10.0.5.100
+* Inbound-interface: eth0
+
+***
+
+**Source:**
+
+Rule 10: Port forward http to web01
+* Source address: 10.0.5.0/24
+* Outbound-interface: eth0
+* Translation: Masquerade
 
 
 ## web01 Multi-Factor Authentication
@@ -45,7 +67,7 @@ One router is elected a master and grabs the virtual address and lower priority 
 * sudo yum install epel-release
 * sudo yum install google-authenticator
 * Initialize google authenticator with the command: google-authenticator
-* * It is best to do this over ssh otherwise the QR code generated may go off the screen, making it impossible to scan
+* * It is best to do this over SSH otherwise the QR code generated may go off the screen, making it impossible to scan
 * Configure it as needed, responding 'y' or 'n' to its questions. I responded yes to the question of increasing the time-skew
 * Edit and append the following to _/etc/pam.d/sshd:_
 ```
