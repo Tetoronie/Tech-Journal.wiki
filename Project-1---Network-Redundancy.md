@@ -37,6 +37,16 @@ One router is elected a master and grabs the virtual address and lower priority 
 * VRID: 10
 * Master: VyOS1
 
+## VyOS Interface Config
+### VyOS1:
+* eth0: 10.0.17.18
+* eth1: 10.0.5.2
+* eth2: 10.0.4.2
+### VyOS2:
+* eth0: 10.0.17.58
+* eth1: 10.0.5.3
+* eth2: 10.0.4.3
+
 ## NAT Config
 **Destination:**
 
@@ -81,3 +91,10 @@ auth    required      pam_google_authenticator.so
 Match User [user]
     AuthenticationMethods keyboard-interactive`
 ```
+
+## Reflections
+I found that setting up the firewall redundancy was much easier than I expected, only really needing a feel lines of commands. I decided to try out using ansible rather than configuring both firewalls individually, using a guide created by Brandon Wilbur. It was a bit tricky to get going, having to understand how the ssh keys worked with ansible. I also was having trouble using it after VRRP was running so I had to disable VRRP on the WAN momentarily, to allow for the playbook to run on both.
+
+
+## References
+* https://brandon-wilbur.github.io/sec440/network_redundancy/ansible_automation.html
