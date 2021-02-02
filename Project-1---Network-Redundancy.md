@@ -40,7 +40,7 @@ One router is elected a master and grabs the virtual address and lower priority 
 ### Interface Config
 
 
-### MFA on web01
+## web01 Multi-Factor Authentication
 * install epel-release and google authenticator
 * sudo yum install epel-release
 * sudo yum install google-authenticator
