@@ -36,6 +36,13 @@
 * set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet [Subnet] range POOL1 start [IP range start]
 * set service dhcp-server shared-network-name [DHCPPOOLNAME] subnet [Subnet] range POOL1 stop [IP range end]
 
+## Configure Nested ESXI servers
+* Downloaded OVA from VMWare
+* Deploy New Virtual Machine in ESXI, selecting 'Deploy from OVA'
+* Select ESXI OVA
+* Configure similar to physical ESXI server
+* Set networking and IP address for each
+* Create datastore on each nested ESXI instance
 
 ## Journal
 * **1/29/21:**
