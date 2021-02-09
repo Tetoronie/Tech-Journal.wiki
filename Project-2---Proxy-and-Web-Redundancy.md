@@ -52,3 +52,6 @@ Syntax Explained:
 *_backend_ specifies where the traffic will be forwarded to. The name "http_back" is used to match up with the frontend
 * _balance_ specifies the load balancing algorithm to be used. Roundrobin is used here.
 * _server_ specifies what servers the backend should forward too. A name and IP is specified. The "check" parameter will send periodic requests to the server to ensure it is readily available. 
+
+## Reconfiguring the firewalls
+In project 1, we port forwarded all port 80 traffic to web01. We now want to forward port 80 to the proxies
