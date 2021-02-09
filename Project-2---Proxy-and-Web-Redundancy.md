@@ -15,3 +15,4 @@ network:
          nameservers:
              addresses: [10.0.4.1, 8.8.8.8]
 ```
+* The hostname can be changed in the file _/etc/hostname_
