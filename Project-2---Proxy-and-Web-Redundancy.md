@@ -16,6 +16,10 @@ network:
              addresses: [10.0.4.1, 8.8.8.8]
 ```
 * The hostname can be changed in the file _/etc/hostname_
+* Open port 80
+* sudo ufw enable
+* sudo ufw allow from any to any port 80 proto tcp
+* sudo ufw reload
 ### NAT
 To reach out to the internet another NAT rule has to be created on the firewalls. This rule is added to both firewalls:
 ```
