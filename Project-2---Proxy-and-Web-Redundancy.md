@@ -16,3 +16,17 @@ network:
              addresses: [10.0.4.1, 8.8.8.8]
 ```
 * The hostname can be changed in the file _/etc/hostname_
+### NAT
+To reach out to the internet another NAT rule has to be created on the firewalls:
+```
+rule 20 {
+     description "NAT from DMZ to WAN"
+     outbound-interface eth0
+     source {
+         address 10.0.4.0/24
+     }
+     translation {
+         address masquerade
+     }
+}
+```
