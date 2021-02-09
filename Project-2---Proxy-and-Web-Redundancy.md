@@ -45,7 +45,7 @@ backend http_back
     server web01 10.0.5.100:80 check
     server web02 10.0.5.101:80 check
 ```
-Explained: 
+Syntax Explained: 
 * _frontend_ defines the listener, with "http_front" being the name of this frontend
 * _bind_ specifies what address and port to listen on. Here it is listening for anything on port 80
 * _default_backend_ specifies what backend to use with this frontend. "http_back" is used as the name.
