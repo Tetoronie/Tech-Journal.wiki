@@ -45,3 +45,10 @@ backend http_back
     server web01 10.0.5.100:80 check
     server web02 10.0.5.101:80 check
 ```
+Explained: 
+* _frontend_ defines the listener, with "http_front" being the name of this frontend
+* _bind_ specifies what address and port to listen on. Here it is listening for anything on port 80
+* _default_backend_ specifies what backend to use with this frontend. "http_back" is used as the name.
+*_backend_ specifies where the traffic will be forwarded to. The name "http_back" is used to match up with the frontend
+* _balance_ specifies the load balancing algorithm to be used. Roundrobin is used here.
+* _server_ specifies what servers the backend should forward too. A name and IP is specified. The "check" parameter will send periodic requests to the server to ensure it is readily available. 
