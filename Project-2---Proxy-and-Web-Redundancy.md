@@ -30,3 +30,18 @@ rule 20 {
      }
 }
 ```
+
+## Install and configure HAProxy
+Now that we have network access we can install HAProxy:
+* sudo apt install haproxy -y
+Once HAProxy is installed, its configuration can be found at _/etc/haproxy_. To setup the load balancer and proxy we just have to add a few lines to the bottom of the _haproxy.cfg_ file:
+```
+frontend http_front
+    bind *:80
+    default_backend http_back
+
+backend http_back
+    balance roundrobin
+    server web01 10.0.5.100:80 check
+    server web02 10.0.5.101:80 check
+```
