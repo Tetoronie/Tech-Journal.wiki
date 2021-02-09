@@ -17,7 +17,7 @@ network:
 ```
 * The hostname can be changed in the file _/etc/hostname_
 ### NAT
-To reach out to the internet another NAT rule has to be created on the firewalls:
+To reach out to the internet another NAT rule has to be created on the firewalls. This rule is added to both firewalls:
 ```
 rule 20 {
      description "NAT from DMZ to WAN"
