@@ -1,5 +1,6 @@
 ## Requirements and deliverables
-
+## Network Map
+![](https://github.com/Tetoronie/Tech-Journal/blob/master/SystemSecurityMap.png)
 ## Setting up the servers
 Two Ubuntu servers were provided to be used as the proxies and load balancers. These servers were placed on the DMZ and will forward web traffic to the webservers on the LAN. They first need to be networked to receive internet access. This is done using netplan
 * Netplan configuration file is found at _/etc/netplan/_
