@@ -14,5 +14,10 @@ After installing, it will prompt to open the web interface to continue. You can 
 Create a new SSO domain, as this is our first VCSA. Set the SSO domain name and password. I used the same domain name for VCSA. Finish with the setup and you should be prompted to login using the credentials you just created.
 
 ## Configuring vCenter Server
+### Create new users
+Select the menu drop down up top and then select administration. Under "Single Sign On", select "Users and Groups". Under the users tab, select the created domain and then click add user. After creating the user, find the group you wish to add them to under the groups tab. Edit the group and put the user in the group.
+
+Go up to "Global Permissions". Add a new permission with the plus. Select the newly created user and the role you want them to have.
+
 
 
