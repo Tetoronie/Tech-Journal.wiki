@@ -11,6 +11,8 @@ Next, configure the network settings. Choose the network, in this case "Nested-L
 
 After installing, it will prompt to open the web interface to continue. You can check your IP settings again if needed. Click Next.
 
-Create a new SSO domain, as this is our first VCSA. Set the SSO domain name and password. I used the same domain name for VCSA.
+Create a new SSO domain, as this is our first VCSA. Set the SSO domain name and password. I used the same domain name for VCSA. Finish with the setup and you should be prompted to login using the credentials you just created.
+
+## Configuring vCenter Server
 
 
