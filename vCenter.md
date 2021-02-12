@@ -19,5 +19,8 @@ Select the menu drop down up top and then select administration. Under "Single S
 
 Go up to "Global Permissions". Add a new permission with the plus. Select the newly created user and the role you want them to have.
 
+### Datacenter and Clusters
+Browse to the "Hosts and Clusters" menu. Click the "Action" drop down and select "New Datacenter", giving it a name. Open the newly created data center, and again click the "action" drop down and select new cluster, naming it. Within the new cluster, go to the "Configure" tab and then "Quickstart". Click the add button to add hosts. Provide the IP or FQDN of each host you want to add, I added the FQDN of my three nested ESXI hosts.
 
 
+Wait for the hosts to be migrated and ready for configuration. Once this is finished, click "configure cluster". Leave the distributed switch settings the same, except for adding the switch to a physical adapter. Leave the advanced options page alone, and finish configuring.
