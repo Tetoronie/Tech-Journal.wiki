@@ -58,5 +58,31 @@ Syntax Explained:
 * _balance_ specifies the load balancing algorithm to be used. Roundrobin is used here.
 * _server_ specifies what servers the backend should forward too. A name and IP is specified. The "check" parameter will send periodic requests to the server to ensure it is readily available. 
 
+## Installing and configuring keepalived
+We also want the proxy servers to be redundant, switching to a backup when one goes down. To do this we can use the package _keepalived_.
+* Install: sudo apt install keepalived -y
+To configure and setup keepalive, create the file `/etc/keepalived/keepalived.conf`. I created my file as below on HA1:
+```
+vrrp_sync_group proxyGroup1 {
+    group {
+        proxy
+    }
+}
+ 
+vrrp_instance proxy {
+    state MASTER
+    interface ens160
+    virtual_router_id 20
+    priority 100
+    advert_int 1
+    unicast_peer {
+        10.0.4.101
+    }
+    virtual_ipaddress {
+        10.0.4.12
+    }
+}
+```
+
 ## Reconfiguring the firewalls
 In project 1, we port forwarded all port 80 traffic to web01. We now want to forward port 80 to the proxies
