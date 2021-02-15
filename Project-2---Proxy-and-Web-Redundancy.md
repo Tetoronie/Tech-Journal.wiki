@@ -107,4 +107,19 @@ vrrp_instance proxy {
 ```
 
 ## Reconfiguring the firewalls
-In project 1, we port forwarded all port 80 traffic to web01. We now want to forward port 80 to the proxies
+In project 1, we port forwarded all port 80 traffic to web01. We now want to forward port 80 to the proxies so that it can be properly balanced and our redundancy is not put to waste. To do this we simply change the existing NAT destination rule to point to the new virtual address of our proxy group. The new rule below:
+```
+nat {
+    destination {
+        rule 10 {
+            description "Forward web traffic to proxies"
+            destination {
+                port 80
+            }
+            inbound-interface eth0
+            protocol tcp
+            translation {
+                address 10.0.4.12
+            }
+```
+
