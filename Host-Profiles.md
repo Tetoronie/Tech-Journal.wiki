@@ -11,3 +11,4 @@ ESXTOP can be used to monitor the real-time performance of the ESXI host. It sho
 * Disable SSH
 * Disable ESXi SHell
 * Change NTP server from `pool.ntp.org` to `time.google.com`
+* Join `chris.local` Active Directory domain
