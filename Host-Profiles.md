@@ -10,3 +10,4 @@ ESXTOP can be used to monitor the real-time performance of the ESXI host. It sho
 * Connect it to new vSwitch and Port Group (HostTest)
 * Disable SSH
 * Disable ESXi SHell
+* Change NTP server from `pool.ntp.org` to `time.google.com`
