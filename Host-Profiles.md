@@ -4,3 +4,9 @@ Host profiles work as a configuration template that can be applied to any other 
 
 ## ESXTOP
 ESXTOP can be used to monitor the real-time performance of the ESXI host. It shows stats like CPU usage, memory usage.
+
+## Created Host Profile
+* Add Network Adapter
+* Connect it to new vSwitch and Port Group (HostTest)
+* Disable SSH
+* Disable ESXi SHell
