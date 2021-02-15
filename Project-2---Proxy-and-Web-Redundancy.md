@@ -83,6 +83,28 @@ vrrp_instance proxy {
     }
 }
 ```
+Then I replicated this on HA2, slighty changing some of the values:
+```
+vrrp_sync_group proxyGroup1 {
+    group {
+        proxy
+    }
+}
+ 
+vrrp_instance proxy {
+    state BACKUP
+    interface ens160
+    virtual_router_id 20
+    priority 90
+    advert_int 1
+    unicast_peer {
+        10.0.4.100
+    }
+    virtual_ipaddress {
+        10.0.4.12
+    }
+}
+```
 
 ## Reconfiguring the firewalls
 In project 1, we port forwarded all port 80 traffic to web01. We now want to forward port 80 to the proxies
