@@ -14,3 +14,14 @@ Once esxtop is displaying, you can hit the f key to bring up the fields to sort 
 * Disable ESXi SHell
 * Change NTP server from `pool.ntp.org` to `time.google.com`
 * Create User `Admin` as an administrator and set role to Admin. Has a set password.
+
+## Using Host Profile
+In the view of your host profile, select 'actions' and then 'attach/detach'. Here you can choose which clusters or hosts to attach this profile to. Once the profile is attached, you can select 'Check host compliance' in the action menu. This will compare the host profile settings to the hosts and return back their degrees of compliance.
+
+
+
+![](https://github.com/Tetoronie/Tech-Journal/blob/master/sys350-Lab3-ComplianceCheck1.PNG)
+View of compliance check with failures
+
+
+
