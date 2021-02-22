@@ -1,0 +1,12 @@
+# Creating a distributed switch
+Navigate to the networks menu and then browse to your datacenter. In the actions menu, select the option to create a 'new distributed switch'. Follow the prompts, naming the Distributed Switch and configuring its uplinks. For this lab we are only using one uplink. You can add one of your vLans to start and can add the others later. 
+
+Once the distributed switch is created, we need to configure and add more port groups. The port groups we will be setting up in this lab are:
+* VLAN 5 - Storage
+* VLAN 10 - Servers
+* VLAN 20 - ESXI Management
+* VLAN 40 - Guest
+* VLAN 60 - DMZ
+First we have to give our first port group a VLAN ID. Browse to the action menu of your new switch, selecting 'Manage Distributed Port Groups' under 'Distributed Port Groups'. Select "VLAN" as the policy for the first question, then select the port group that we want to add a VLAN ID to. Set the VLAN type to "VLAN" and then set its ID, in this case I set the VLAN storage to 5.
+
+Now we can proceed to creating the other port groups. Under the same menu, select 'New Distributed Port Group' this time. Give it a name and then set its VLAN type to 'VLAN' and give it a VLAN ID. Repeat this for each of the port groups that need to be created.
