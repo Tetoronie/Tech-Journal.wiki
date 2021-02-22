@@ -3,7 +3,9 @@
 Host profiles work as a configuration template that can be applied to any other host to copy its configuration. It allows to create a base host with all of the needed settings that can then be deployed to other hosts or act as a compliance check, comparing the configuration of others to it. One use case could be to deploy a handful of Linux VMs with pre-configured networking, firewalls and packages, rather than manually. It could also be used to update DNS configuration if you make a change in your environment or also Active Directory configurations. If you need to modify firewalls, you can use a host profile to deploy new firewall configurations to a handful of other hosts. It can also be used to update networking configurations like port groups or vSwitches.
 
 ## ESXTOP
-ESXTOP can be used to monitor the real-time performance of the ESXI host. It shows stats like CPU usage, memory usage.
+ESXTOP can be used to monitor the real-time performance of the ESXI host. It shows stats like CPU usage, memory usage. A issue I ran into with esxtop, was it not displaying properly making it very difficult to use. I found that all you have to do fix this is enter the command: `TERM=xterm` and it should display properly.
+
+Once esxtop is displaying, you can hit the f key to bring up the fields to sort processes by.
 
 ## Created Host Profile
 * Add Network Adapter
