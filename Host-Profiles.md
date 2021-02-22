@@ -24,4 +24,5 @@ To remediate the hosts not in compliance, select 'Remediate' from the action men
 View of compliance check with failures
 
 
-
+!{}(https://github.com/Tetoronie/Tech-Journal/blob/master/sys350-Lab3-ComplianceCheck2.PNG)
+View of compliance check with all hosts compliant, after remediation
