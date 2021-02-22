@@ -15,10 +15,10 @@ Once esxtop is displaying, you can hit the f key to bring up the fields to sort 
 * Change NTP server from `pool.ntp.org` to `time.google.com`
 * Create User `Admin` as an administrator and set role to Admin. Has a set password.
 
-## Using Host Profile
+## Using Host Profiles
 In the view of your host profile, select 'actions' and then 'attach/detach'. Here you can choose which clusters or hosts to attach this profile to. Once the profile is attached, you can select 'Check host compliance' in the action menu. This will compare the host profile settings to the hosts and return back their degrees of compliance.
 
-
+To remediate the hosts not in compliance, select 'Remediate' from the action menu. You can then select all of the hosts you will to remediate and bring in line with the host profile. After the system is finished remediate, make sure to check the compliance again that the changes actually went through.
 
 ![](https://github.com/Tetoronie/Tech-Journal/blob/master/sys350-Lab3-ComplianceCheck1.PNG)
 View of compliance check with failures
