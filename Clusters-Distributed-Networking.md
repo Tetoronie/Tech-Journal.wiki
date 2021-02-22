@@ -13,3 +13,6 @@ Now we can proceed to creating the other port groups. Under the same menu, selec
 
 ## Ephemeral ports VS Static Ports
 When creating these port groups there is an option to select between ephemeral binding or static binding. Static binding, when selected a port is automatically selected and reserved for that group. It is always active and does not go away. In ephemeral binding, a port is only assigned when a virtual machine connected to that port group is powered on and it NIC is active. Ephemeral ports can be useful for recovery purposes. It is not often that recovery needs to be done, so reserving a port for it would be somewhat of a waste, by making it ephemeral it allows for access in those rare cases. Therefore it may be useful on a management VLAN. 
+
+## Adding hosts to your distributed 
+In the action menu of your new distributed switch, select "Add and Manage Hosts". We want to add hosts here in the first menu. Then we can select our new hosts on the page, adding all of the nested ESXI hosts. In the next menu we select the Virtual NIC to connect the distributed switch to. It is best and safest to connect it to a new Virtual NIC that is not in use by any other switches. Select the 'Assign Uplink' button at the top and select 'uplink 1', applying this for all hosts.
