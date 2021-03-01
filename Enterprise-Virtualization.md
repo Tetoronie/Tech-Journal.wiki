@@ -2,3 +2,4 @@
 * [[vCenter]]
 * [[Host Profiles]]
 * [[Clusters/Distributed Networking]]
+* [[Storage - TrueNAS]]
