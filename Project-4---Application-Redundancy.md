@@ -20,3 +20,7 @@ Then on the webservers, we copy that folder over to the `/var/www/html/` folder 
 We also need to install php on the webservers. This can be done with:
 
 `sudo yum install php -y`
+
+# Setting up the databases
+
+## Redundancy
