@@ -9,10 +9,14 @@ With the networking setup we can move on.
 # Setting up the webservers
 OsTicket can be downloaded from the website or github. I chose to download the program from the website and then transfer the files over to the webservers with SCP.
 
-First download and unzip the files within the downloaded zip. We only need the _upload_ folder. Copy that over to the webservers:
+First download and unzip the files within the downloaded zip. We only need the `upload` folder. Copy that over to the webservers:
 
 `scp -r upload/ admin@10.0.5.100:/home/admin/`
 
 Then on the webservers, we copy that folder over to the `/var/www/html/` folder and rename it to "osTicket" at the same time:
 
 `sudo cp -r upload/ /var/www/html/osTicket`
+
+We also need to install php on the webservers. This can be done with:
+
+`sudo yum install php -y`
