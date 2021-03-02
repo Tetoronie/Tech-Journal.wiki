@@ -15,4 +15,4 @@ First download and unzip the files within the downloaded zip. We only need the _
 
 Then on the webservers, we copy that folder over to the `/var/www/html/` folder and rename it to "osTicket" at the same time:
 
-`sudo cp -r upload/ /var/www/html/osTicket
+`sudo cp -r upload/ /var/www/html/osTicket`
