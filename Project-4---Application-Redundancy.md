@@ -23,5 +23,6 @@ We also need to install php on the webservers. This can be done with:
 
 # Setting up the databases
 The database servers need mysql to be installed. This is done with:
+
 ` sudo apt install mysql-server -y`
 ## Redundancy
