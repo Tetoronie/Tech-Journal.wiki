@@ -41,7 +41,7 @@ Now we need to create a database and a user with privileges for osTicket.
 sudo mysql
 CREATE database osTicket;
 CREATE USER 'osticket'@'%' IDENTIFIED BY 'PASSWORD';
-GRANT ALL PRIVILEGEs ON osTicket.* TO 'osticket'@'%';
+GRANT ALL PRIVILEGEs ON *.* TO 'osticket'@'%';
 ```
 
 # osTicket install
