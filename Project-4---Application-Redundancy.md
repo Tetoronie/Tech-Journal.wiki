@@ -35,11 +35,13 @@ Set the password and other security settings with:
 
 ` sudo mysql_secure_installation`
 
-Open MySQL, Create a user and grant privileges with:
+Open MySQL, Create a user for osTicket and grant privileges with:
+Now we need to create a database and a user with privileges for osTicket.
 ```
 sudo mysql
-CREATE USER 'USER'@localhost IDENTIFIED BY 'PASSWORD';
-GRANT PRIVILEGE ON database.table TO 'USER'@localhost;
+CREATE database osTicket;
+CREATE USER 'osticket'@localhost IDENTIFIED BY 'PASSWORD';
+GRANT ALL PRIVILEGEs ON osTicket.* TO 'osticket'@localhost;
 ```
 ## Redundancy
 MySQL Replication can be used to achieve redundancy across our database servers.
