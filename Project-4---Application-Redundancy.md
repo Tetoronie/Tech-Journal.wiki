@@ -40,15 +40,16 @@ Now we need to create a database and a user with privileges for osTicket.
 ```
 sudo mysql
 CREATE database osTicket;
-CREATE USER 'osticket'@localhost IDENTIFIED BY 'PASSWORD';
-GRANT ALL PRIVILEGEs ON osTicket.* TO 'osticket'@localhost;
+CREATE USER 'osticket'@'%' IDENTIFIED BY 'PASSWORD';
+GRANT ALL PRIVILEGEs ON osTicket.* TO 'osticket'@'%';
 ```
-## Redundancy and Replication
-MySQL Replication can be used to achieve redundancy across our database servers.
-
-`GRANT REPLICATION SLAVE ON *.* TO 'slave_user'@'%'`
 
 # osTicket install
 To install browse to your webserver: `http:/'webserver'/osTicket`. OsTicket will guide you through most of the process, providing steps and commands needed to be performed. It will ask you to copy a config file and then give it read/write permissions. After doing this, it is likely that it will still not work. This is because of SELinux. To get around this we can simple disable it for now. To disable SELinux, browse to _/etc/selinux/_
 
 Modify the file _config_ and change the line `SELINUX=enabled` to `SELINUX=permissive`, then run the command `sudo setenforce 0`. This should allow you to proceed with the osTicket install.
+
+## Redundancy and Replication
+MySQL Replication can be used to achieve redundancy across our database servers.
+
+`GRANT REPLICATION SLAVE ON *.* TO 'slave_user'@'%'`
