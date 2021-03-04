@@ -7,13 +7,13 @@ Three new ubuntu servers were provided to be used as the redundant database syst
 With the networking setup we can move on.
 
 # Setting up the webservers
-OsTicket can be downloaded from the website or github. I chose to download the program from the website and then transfer the files over to the webservers with SCP.
+OsTicket can be downloaded from the website or github. I chose to download the program from the website and then transfer the files over to the webservers with SCP. We only need to transfer the files of osTicket to one webserver, because we will be transfering the files over to the other after the install to replicate it.
 
-First download and unzip the files within the downloaded zip. We only need the `upload` folder. Copy that over to the webservers:
+First download and unzip the files within the downloaded zip. We only need the `upload` folder. Copy that over to one of the webservers:
 
 `scp -r upload/ admin@10.0.5.100:/home/admin/`
 
-Then on the webservers, we copy that folder over to the `/var/www/html/` folder and rename it to "osTicket" at the same time:
+Then on the webserver, we copy that folder over to the `/var/www/html/` folder and rename it to "osTicket" at the same time:
 
 `sudo cp -r upload/ /var/www/html/osTicket`
 
@@ -43,3 +43,8 @@ GRANT PRIVILEGE ON database.table TO 'USER'@localhost;
 ```
 ## Redundancy
 MySQL Replication can be used to achieve redundancy across our database servers.
+
+
+
+# osTicket install
+To install browse to your webserver: `http:/'webserver'/osTicket`. OsTicket will guide you through most of the process, providing steps and commands needed to be performed. It will ask you to copy a config file and then give it read/write permissions. After doing this, it is likely that it will still not work. This is because of SELinux. To get around this we can simple disable it for now. To disable SELinux, browse to _/etc/selinux/_.
