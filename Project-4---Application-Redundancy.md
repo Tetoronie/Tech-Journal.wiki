@@ -42,7 +42,7 @@ sudo mysql
 CREATE database osTicket;
 CREATE USER 'osticket'@'%' IDENTIFIED BY 'PASSWORD';
 GRANT ALL PRIVILEGEs ON *.* TO 'osticket'@'%';
-ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
+ALTER USER 'osticket'@'%' IDENTIFIED WITH mysql_native_password BY 'password';
 ```
 
 # osTicket install
