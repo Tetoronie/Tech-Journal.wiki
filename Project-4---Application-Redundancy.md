@@ -25,5 +25,9 @@ We also need to install php on the webservers. This can be done with:
 The database servers need mysql to be installed. This is done with:
 
 ` sudo apt install mysql-server -y`
+
+Set the password and other security settings with:
+
+` sudo mysql_secure_installation`
 ## Redundancy
 MySQL Replication can be used to achieve redundancy across our database servers.
