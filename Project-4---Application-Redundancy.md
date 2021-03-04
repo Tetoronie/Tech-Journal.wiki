@@ -29,5 +29,13 @@ The database servers need mysql to be installed. This is done with:
 Set the password and other security settings with:
 
 ` sudo mysql_secure_installation`
+
+Open MySQL, Create a user and grant privileges with:
+
+`sudo mysql`
+
+`CREATE USER 'USER'@localhost IDENTIFIED BY 'PASSWORD';`
+
+`GRANT PRIVILEGE ON database.table TO 'USER'@localhost;`
 ## Redundancy
 MySQL Replication can be used to achieve redundancy across our database servers.
