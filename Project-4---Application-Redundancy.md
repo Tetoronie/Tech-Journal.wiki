@@ -31,11 +31,12 @@ Set the password and other security settings with:
 ` sudo mysql_secure_installation`
 
 Open MySQL, Create a user and grant privileges with:
+```
+sudo mysql
 
-`sudo mysql`
+CREATE USER 'USER'@localhost IDENTIFIED BY 'PASSWORD';
 
-`CREATE USER 'USER'@localhost IDENTIFIED BY 'PASSWORD';`
-
-`GRANT PRIVILEGE ON database.table TO 'USER'@localhost;`
+GRANT PRIVILEGE ON database.table TO 'USER'@localhost;
+```
 ## Redundancy
 MySQL Replication can be used to achieve redundancy across our database servers.
