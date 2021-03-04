@@ -17,9 +17,14 @@ Then on the webservers, we copy that folder over to the `/var/www/html/` folder 
 
 `sudo cp -r upload/ /var/www/html/osTicket`
 
-We also need to install php on the webservers. This can be done with:
+We also need to install php on the webservers. We need php 7.2 or greater for osTicket so we must do a few extra steps. This can be done with:
 
-`sudo yum install php -y`
+```
+sudo yum install epel-release –y
+sudo yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm
+sudo yum-config-manager ––enable remi–php72
+sudo yum install php php-common php-mysql -y
+```
 
 # Setting up the databases
 The database servers need mysql to be installed. This is done with:
