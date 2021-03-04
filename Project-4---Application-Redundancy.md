@@ -33,9 +33,7 @@ Set the password and other security settings with:
 Open MySQL, Create a user and grant privileges with:
 ```
 sudo mysql
-
 CREATE USER 'USER'@localhost IDENTIFIED BY 'PASSWORD';
-
 GRANT PRIVILEGE ON database.table TO 'USER'@localhost;
 ```
 ## Redundancy
