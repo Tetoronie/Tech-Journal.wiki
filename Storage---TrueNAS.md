@@ -15,3 +15,10 @@ Give the share a name and under 'Device' select the ISCSI ZVOL created earlier. 
 ## NFS Share
 In the same 'Sharing' menu, select 'Unix Shares (NFS)'. Here we can create our NFS share. Add a new share. At the top select the path for this share, making sure to select the 'NFS' pool created earlier. Below a description can be set if wanted. There is also the 'All Dirs' option that mounts any subdirectories within in the share as well. Under advanced options, there are options to set permissions, and authorized networks/hosts and also read only options. For this lab, none of this needs to be modified. Click submit when done.
 
+
+# Adding the ISCSI share to ESXI
+In the ESXI web interface, browse to 'Networking' and then 'VMKernel NICs'. Create a new NIC here, adding it to the portgroup that TRUENAS exists on. Give it an unused IP on that network. In my case I set the new NIC to the 'Nested-LAN' portgroup and gave it an ip of 10.0.17.200.
+
+In the 'Storage' menu, browse to 'Adapters'. Click 'Software iSCSI' and set it to enabled. Under 'Network Port Bindings' add both VMKernel NICs(vmk0, vmk1). In the 'Dynamic targets' section add two dynamic targets for the IP of the TRUENAS host and the IP of the new VMKernal NIC. In my case they are 10.0.17.55 and 10.0.17.200.
+
+Go to the 'Devices' tab and hit the 'Rescan' button. You should see a new device appear with 'TrueNAS ISCSI' in the name. Select it and hit 'New Datastore' up top. Give it a name like 'TRUENAS-ISCSI' and select your partition size, I used full disk. You should then be able to see it and browse it under your datastores.
