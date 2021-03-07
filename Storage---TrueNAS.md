@@ -22,3 +22,9 @@ In the ESXI web interface, browse to 'Networking' and then 'VMKernel NICs'. Crea
 In the 'Storage' menu, browse to 'Adapters'. Click 'Software iSCSI' and set it to enabled. Under 'Network Port Bindings' add both VMKernel NICs(vmk0, vmk1). In the 'Dynamic targets' section add two dynamic targets for the IP of the TRUENAS host and the IP of the new VMKernal NIC. In my case they are 10.0.17.55 and 10.0.17.200.
 
 Go to the 'Devices' tab and hit the 'Rescan' button. You should see a new device appear with 'TrueNAS ISCSI' in the name. Select it and hit 'New Datastore' up top. Give it a name like 'TRUENAS-ISCSI' and select your partition size, I used full disk. You should then be able to see it and browse it under your datastores.
+
+# Adding the NFS share to ESXI
+In the 'Datastore' menu create a new datastore. Set the creation type to 'Mount NFS datastore'. On the next page, set the NFS Mount details:
+* Name: TRUENAS - NFS
+* NFS Server: 10.0.17.55
+* NFS Share: /mnt/NFS/
