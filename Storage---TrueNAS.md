@@ -1,5 +1,14 @@
 # TrueNAS storage
 3/5/2021
+# Installing TrueNAS
+
+Download the TrueNAS Core ISO from truenas.com and upload this ISO to one of your datastores within ESXI. With the ISO uploaded, create a new VM from the ESXI interface. TrueNAS recommends 8GBs of memory. We will also add 6 additional hard disks to the VM, which will be used for the shares. Give each of these 50GB of storage. Put the VM on your Nested-LAN.
+
+With the VM settings done, and the ISO selected, boot the VM up. Follow the installation process on the VM which is pretty simple. Choose the first disk to install to, and none of the others. Then set a password and select boot via bios. It will then install and once done, open the console for the VM.
+
+In the console we can setup the network so that we can browse to the web interface. First select option one to configure the network interfaces and set the IP. I set the IP to 10.0.17.55 for this lab. Next, select option 4 to configure the default route and input your gateway address. Then select option 6 to configure DNS.
+
+With the networking setup, you can browse to the web interface at its set IP(10.0.17.55) and login with your set password.
 
 ## Creating ISCSI and NFS share in TrueNAS
 Within the TrueNAS interface, navigate to the 'Services' tab. Turn on both the 'NFS' and 'ISCSI' services and set them to start automatically.
