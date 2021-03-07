@@ -27,4 +27,4 @@ Go to the 'Devices' tab and hit the 'Rescan' button. You should see a new device
 In the 'Datastore' menu create a new datastore. Set the creation type to 'Mount NFS datastore'. On the next page, set the NFS Mount details:
 * Name: TRUENAS - NFS
 * NFS Server: 10.0.17.55
-* NFS Share: /mnt/NFS/
+* NFS Share: /mnt/NFS
