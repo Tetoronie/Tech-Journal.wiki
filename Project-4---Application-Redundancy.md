@@ -51,9 +51,23 @@ To install browse to your webserver: `http:/'webserver'/osTicket`. OsTicket will
 Modify the file _config_ and change the line `SELINUX=enabled` to `SELINUX=permissive`, then run the command `sudo setenforce 0`. This should allow you to proceed with the osTicket install.
 
 ## Redundancy and Replication
-MySQL Replication can be used to achieve redundancy across our database servers. We will be using a master-master replication setup, which means that any of the servers have the ability to write to the database, rather than only one master being able to make changes to the database in a typical master-slave system.
+MySQL Replication can be used to achieve redundancy across our database servers. We will be using multi-primary, which means that any of the servers have the ability to write to the database, rather than only one master being able to make changes to the database in a typical master-slave system.
 
 First create a user that will be used for redundancy
 `GRANT REPLICATION SLAVE ON *.* TO 'osticket'@'%'`
 
 Edit the file `my.cnf` found at `/etc/mysql/` and add all the lines found [here](https://github.com/Tetoronie/Tech-Journal/blob/master/DatabaseRedundancy/my.cnf) to the bottom of `my.cnf`. Modify the IPs for your systems. Within the host specific configuration at the bottom, ensure each host has a different `server_id` and `report_host` is set to the host IP of that system.
+
+`CHANGE MASTER TO MASTER_USER='osticket', MASTER_PASSWORD='password' FOR CHANNEL 'group_replication_recovery';`
+
+`INSTALL PLUGIN group_replication SONAME 'group_replication.so';`
+
+Ensure the plugin is installed with `SHOW PLUGINS;` and look for **group_replication** at the bottom.
+
+Repeat these steps for each database host.
+
+### Starting the redundancy group
+On the first system to join the group, these commands are needed:
+```SET GLOBAL group_replication_bootstrap_group=ON;
+START GROUP_REPLICATION;
+SET GLOBAL group_replication_bootstrap_group=OFF;```
