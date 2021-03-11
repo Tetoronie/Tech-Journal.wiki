@@ -68,6 +68,8 @@ Repeat these steps for each database host.
 
 ### Starting the redundancy group
 On the first system to join the group, these commands are needed:
-```SET GLOBAL group_replication_bootstrap_group=ON;
+```
+SET GLOBAL group_replication_bootstrap_group=ON;
 START GROUP_REPLICATION;
-SET GLOBAL group_replication_bootstrap_group=OFF;```
+SET GLOBAL group_replication_bootstrap_group=OFF;
+```
