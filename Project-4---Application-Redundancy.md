@@ -73,3 +73,12 @@ SET GLOBAL group_replication_bootstrap_group=ON;
 START GROUP_REPLICATION;
 SET GLOBAL group_replication_bootstrap_group=OFF;
 ```
+After initializing the first database, we only need to start group replication on the others:
+
+`START GROUP_REPLICATION;`
+
+To check that they are all connected, run:
+
+`SELECT * FROM performance_schema.replication_group_members;`
+
+The three hosts should appear with their IP address and the 'MEMBER_STATE' should be 'ONLINE' if set up correctly.
