@@ -76,7 +76,7 @@ To check that they are all connected, run:
 
 `SELECT * FROM performance_schema.replication_group_members;`
 
-The three hosts should appear with their IP address and the 'MEMBER_STATE' should be 'ONLINE' if set up correctly.
+The three hosts should appear with their IP address and the 'MEMBER_STATE' should be 'ONLINE' if set up correctly. Now any created databases should be replicated over to the other databases.
 
 # osTicket install
 To install browse to your webserver: `http:/'webserver'/osTicket`. OsTicket will guide you through most of the process, providing steps and commands needed to be performed. It will ask you to copy a config file and then give it read/write permissions. After doing this, it is likely that it will still not work. This is because of SELinux. To get around this we can simple disable it for now. To disable SELinux, browse to _/etc/selinux/_
