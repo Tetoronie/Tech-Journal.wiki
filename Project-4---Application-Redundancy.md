@@ -45,11 +45,6 @@ GRANT ALL PRIVILEGEs ON *.* TO 'osticket'@'%';
 ALTER USER 'osticket'@'%' IDENTIFIED WITH mysql_native_password BY 'PASSWORD';
 ```
 
-# osTicket install
-To install browse to your webserver: `http:/'webserver'/osTicket`. OsTicket will guide you through most of the process, providing steps and commands needed to be performed. It will ask you to copy a config file and then give it read/write permissions. After doing this, it is likely that it will still not work. This is because of SELinux. To get around this we can simple disable it for now. To disable SELinux, browse to _/etc/selinux/_
-
-Modify the file _config_ and change the line `SELINUX=enabled` to `SELINUX=permissive`, then run the command `sudo setenforce 0`. This should allow you to proceed with the osTicket install.
-
 ## Redundancy and Replication
 MySQL Replication can be used to achieve redundancy across our database servers. We will be using multi-primary, which means that any of the servers have the ability to write to the database, rather than only one master being able to make changes to the database in a typical master-slave system.
 
@@ -82,3 +77,8 @@ To check that they are all connected, run:
 `SELECT * FROM performance_schema.replication_group_members;`
 
 The three hosts should appear with their IP address and the 'MEMBER_STATE' should be 'ONLINE' if set up correctly.
+
+# osTicket install
+To install browse to your webserver: `http:/'webserver'/osTicket`. OsTicket will guide you through most of the process, providing steps and commands needed to be performed. It will ask you to copy a config file and then give it read/write permissions. After doing this, it is likely that it will still not work. This is because of SELinux. To get around this we can simple disable it for now. To disable SELinux, browse to _/etc/selinux/_
+
+Modify the file _config_ and change the line `SELINUX=enabled` to `SELINUX=permissive`, then run the command `sudo setenforce 0`. This should allow you to proceed with the osTicket install.
