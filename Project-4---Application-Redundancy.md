@@ -79,6 +79,12 @@ To check that they are all connected, run:
 The three hosts should appear with their IP address and the 'MEMBER_STATE' should be 'ONLINE' if set up correctly. Now any created databases should be replicated over to the other databases.
 
 # osTicket install
-To install browse to your webserver: `http:/'webserver'/osTicket`. OsTicket will guide you through most of the process, providing steps and commands needed to be performed. It will ask you to copy a config file and then give it read/write permissions. After doing this, it is likely that it will still not work. This is because of SELinux. To get around this we can simple disable it for now. To disable SELinux, browse to _/etc/selinux/_
+Before install we need to create a database for osTicket to install to and populate. We will create a databse called 'osTicket' in mysql:
+
+`create database osTicket;`
+
+This should replicate to the other databases as well.
+
+To install browse to your webserver: `http:/'webserver'/osTicket`. OsTicket will guide you through most of the process, providing steps and commands needed to be performed. It will ask you to copy a config file and then give it read/write permissions. You will also input a the database name and the database user which we created earlier. After doing this, it is likely that it will still not work. This is because of SELinux. To get around this we can simple disable it for now. To disable SELinux, browse to _/etc/selinux/_
 
 Modify the file _config_ and change the line `SELINUX=enabled` to `SELINUX=permissive`, then run the command `sudo setenforce 0`. This should allow you to proceed with the osTicket install.
