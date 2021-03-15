@@ -97,3 +97,11 @@ To install browse to your webserver: `http:/'webserver'/osTicket`. OsTicket will
 
 To disable SELinux, browse to _/etc/selinux/_
 Modify the file _config_ and change the line `SELINUX=enabled` to `SELINUX=permissive`, then run the command `sudo setenforce 0`. This should allow you to proceed with the osTicket install.
+
+With the setup complete on one webserver we only need to copy the osTicket files over to the other. This is done with:
+* On the first webserver:
+* `sudo scp -R /var/www/html/osTicket admin@10.0.5.101:/home/admin`
+* On the second webserver:
+* `sudo cp -R /home/admin/osTicket /var/www/html/osTicket`
+
+You may have to modify SELinux as we did before to get it working on the second webserver
