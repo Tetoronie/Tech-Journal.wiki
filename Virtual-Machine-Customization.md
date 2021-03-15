@@ -19,3 +19,10 @@ In the vSphere client browse to "Profiles and Policies" and "VM Customization Sp
 * Toggle join to 'Windows Server Domain'
 * * Input valid domain account for adding to domain
 * Finish
+
+## Deploying the customized VM
+Find your newly created VM Template within the 'VMs and Templates' section. Select the template and in the action menu, 'New VM from This Template'. Create the VM with a name(this will end up being the hostname). Select the compute resource and datastore to house the new VM on.
+
+In the "Clone Options", toggle the 'Customize the Operating System'. In the next menu, you should see your Customization Specification. After selecting this, it should prompt to input network settings. Finish up the deployment.
+
+The VM will start to deploy and may take some time. You may need to manually log in a few times for the VM to fully configure, or it may do it on its own.
