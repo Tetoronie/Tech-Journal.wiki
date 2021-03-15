@@ -60,7 +60,7 @@ Syntax Explained:
 
 ## Installing and configuring keepalived
 We also want the proxy servers to be redundant, switching to a backup when one goes down. To do this we can use the package _keepalived_.
-* Install: sudo apt install keepalived -y
+* Install: `sudo apt install keepalived -y`
 To configure and setup keepalive, create the file `/etc/keepalived/keepalived.conf`. I created my file as below on HA1:
 ```
 vrrp_sync_group proxyGroup1 {
