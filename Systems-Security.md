@@ -4,3 +4,4 @@
 * [[Project 2 - Proxy and Web Redundancy]]
 * [[Project 3 - Ransomware Mitigation]]
 * [[Project 4 - Application Redundancy]]
+* * [[Availability and Redundancy Security Reflection]]
