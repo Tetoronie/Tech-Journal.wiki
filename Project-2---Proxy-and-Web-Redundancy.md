@@ -38,8 +38,8 @@ rule 20 {
 
 ## Install and configure HAProxy
 Now that we have network access we can install HAProxy:
-* sudo apt install haproxy -y
-Once HAProxy is installed, its configuration can be found at _/etc/haproxy_. To setup the load balancer and proxy we just have to add a few lines to the bottom of the _haproxy.cfg_ file:
+* `sudo apt install haproxy -y`
+* Once HAProxy is installed, its configuration can be found at _/etc/haproxy_. To setup the load balancer and proxy we just have to add a few lines to the bottom of the _haproxy.cfg_ file:
 ```
 frontend http_front
     bind *:80
@@ -61,7 +61,7 @@ Syntax Explained:
 ## Installing and configuring keepalived
 We also want the proxy servers to be redundant, switching to a backup when one goes down. To do this we can use the package _keepalived_.
 * Install: `sudo apt install keepalived -y`
-To configure and setup keepalive, create the file `/etc/keepalived/keepalived.conf`. I created my file as below on HA1:
+* To configure and setup keepalive, create the file `/etc/keepalived/keepalived.conf`. I created my file as below on HA1:
 ```
 vrrp_sync_group proxyGroup1 {
     group {
