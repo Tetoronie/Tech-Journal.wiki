@@ -3,3 +3,4 @@
 * [[Host Profiles]]
 * [[Clusters/Distributed Networking]]
 * [[Storage - TrueNAS]]
+* [[Virtual Machine Customization]]
