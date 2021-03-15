@@ -29,7 +29,7 @@ sudo yum install php php-common php-mysql -y
 # Setting up the databases
 The database servers need mysql to be installed. This is done with:
 
-` sudo apt install mysql-server -y`
+` sudo apt install mysql-server mysql-client -y`
 
 Set the password and other security settings with:
 
@@ -45,7 +45,15 @@ GRANT ALL PRIVILEGEs ON *.* TO 'osticket'@'%';
 ALTER USER 'osticket'@'%' IDENTIFIED WITH mysql_native_password BY 'PASSWORD';
 ```
 
+This user must be the same across all the databases for OsTicket to be able to communicate with all of them.
+
 ## Redundancy and Replication
+Before setting up redundancy and replication within MySQL, we need to use a program like **keepalived** to bind the three databases to a single virtual IP. Setting up keepalive is simple:
+* `sudo apt install keepalived -y`
+* Create and edit file **/etc/keepalived/keepalived.conf**
+* [Sample keepalive config](https://github.com/Tetoronie/Tech-Journal/blob/master/DatabaseRedundancy/keepalived.conf)
+* Repeat this across each database, modifying the peers and priority
+
 MySQL Replication can be used to achieve redundancy across our database servers. We will be using multi-primary, which means that any of the servers have the ability to write to the database, rather than only one master being able to make changes to the database in a typical master-slave system.
 
 First create a user that will be used for redundancy
