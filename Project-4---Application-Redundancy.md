@@ -105,3 +105,10 @@ With the setup complete on one webserver we only need to copy the osTicket files
 * `sudo cp -R /home/admin/osTicket /var/www/html/osTicket`
 
 You may have to modify SELinux as we did before to get it working on the second webserver
+
+# Reflection
+I learned a lot with databases and MySQL in this project and it is nice to have to brush up on my SQL syntax. At first I was looking into using a third party software called 'ClusterControl' to achieve redundancy and replication with the databases. It has a web interface that looked like it would make it quite simple. However after running into some install issues, I discovered that MySQL had its own built in group replication that looked much simpler. Another problem with this is that osTicket stores most of its data in the database, including most of its configurations/settings. This can become a problem in some cases when trying to distinguish the webservers from each other. With this setup there is not much way of avoiding that issue, although it was not much of an issue either way.
+
+# References
+* https://www.digitalocean.com/community/tutorials/how-to-configure-mysql-group-replication-on-ubuntu-16-04
+* https://dev.mysql.com/doc/refman/8.0/en/group-replication.html
