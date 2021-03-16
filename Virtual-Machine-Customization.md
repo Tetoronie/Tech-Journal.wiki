@@ -26,3 +26,5 @@ Find your newly created VM Template within the 'VMs and Templates' section. Sele
 In the "Clone Options", toggle the 'Customize the Operating System'. In the next menu, you should see your Customization Specification. After selecting this, it should prompt to input network settings. Finish up the deployment.
 
 The VM will start to deploy and may take some time. You may need to manually log in a few times for the VM to fully configure, or it may do it on its own.
+
+### [VM Customization Spec XML](https://github.com/Tetoronie/Tech-Journal/blob/master/Windows%20Server%202019.xml)
