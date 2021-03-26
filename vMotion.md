@@ -38,4 +38,4 @@ Repeat for each host, and modifying IP address for each host
 * vMotion priority set to 'Schedule with high priority'
 
 
-When the migration begins a task will appear on the bottom of the screen called 'Relocate Virtual Machine'. The progress bar will show the progress of this task. During this process your VM should stay powered on and have no change in power state if configured correctly. The VM console may disconnect briefly but can be refreshed if needed to resume once migrated.
+When the migration begins a task will appear on the bottom of the screen called 'Relocate Virtual Machine'. The progress bar will show the progress of this task. During this process your VM should stay powered on and have no change in power state if configured correctly. The VM console may disconnect briefly but can be refreshed if needed to resume once migrated. The migrated VMs summary should change to reflect the new host and datastore.
