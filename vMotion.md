@@ -20,4 +20,13 @@ VMWare vMotion is a feature that enables the live migration of virtual machines 
 
 Repeat for each host, and modifying IP address for each host
 
-##
+## Enable DRS
+
+* Configure Cluster
+* Services > vSphere DRS
+* Click edit in top left
+* Switch on DRS
+* Verify "Automation Level" is set to "Fully Automated"
+
+
+
