@@ -6,3 +6,4 @@
 * [[Virtual Machine Customization]]
 * [[vMotion]]
 * [[SRM]]
+* [[ESXI/vCenter Upgrade]]
