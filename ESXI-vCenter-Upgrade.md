@@ -13,6 +13,6 @@ Mount the newly downloaded ISO to a client machine on the same network, Ubuntu w
 Select the VCSA UI installer and choose the linux installer. Select upgrade in the GUI. Follow the prompts in the GUI to install.
 
 
-
+## Install ESXI from ISO
 
 
