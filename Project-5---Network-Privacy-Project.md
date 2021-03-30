@@ -33,4 +33,15 @@ npm install
 sudo usermod -aG zerotier-one <username>
 sudo chmod g+r /var/lib/zerotier-one/authtoken.secret
 
+
+cp -v ztncui/src/etc/default.passwd ztncui/src/etc/passwd
 ```
+
+With that configuration done, start the server with **npm start** while inside the ztncui/src/ directory. The server starts on localhost:3000 by default.
+
+The default log is admin:password which will then prompt you to change the password. Once logged in, the web interface is similar to the zerotier web interface.
+
+## Creating a network
+In the top bar, select 'Add Network' and give it a name.
+
+Select 'Easy Setup' in the network to configure IPv4 Addressing, or have it randomly generate a network for you. If needed, you can configure other settings like default routes or DNS. Otherwise, connect a peer to the network by copying the network ID into the GUI on Windows or on linux, use the command zerotier-cli join <network ID>.
