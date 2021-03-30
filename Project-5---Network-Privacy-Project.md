@@ -28,3 +28,9 @@ sudo apt install make
 git clone https://github.com/key-networks/ztncui
 cd ztncui/src
 npm install
+
+# Configure permissions
+sudo usermod -aG zerotier-one <username>
+sudo chmod g+r /var/lib/zerotier-one/authtoken.secret
+
+```
