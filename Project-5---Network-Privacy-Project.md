@@ -44,4 +44,4 @@ The default log is admin:password which will then prompt you to change the passw
 ## Creating a network
 In the top bar, select 'Add Network' and give it a name.
 
-Select 'Easy Setup' in the network to configure IPv4 Addressing, or have it randomly generate a network for you. If needed, you can configure other settings like default routes or DNS. Otherwise, connect a peer to the network by copying the network ID into the GUI on Windows or on linux, use the command zerotier-cli join {network ID}.
+Select 'Easy Setup' in the network to configure IPv4 Addressing, or have it randomly generate a network for you. If needed, you can configure other settings like default routes or DNS. Otherwise, connect a peer to the network by copying the network ID into the GUI on Windows or on linux, use the command `zerotier-cli join {network ID}`.
