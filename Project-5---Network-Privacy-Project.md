@@ -10,15 +10,13 @@ curl -s https://install.zerotier.com | sudo bash
 
 https://github.com/key-networks/ztncui
 
-# 1. Install a package with repository for your system:
-# On CentOS, install package centos-release-scl available in CentOS repository:
-$ sudo yum install centos-release-scl-rh
+### Install dependencies for ZTNCUI
+On Ubuntu:
+```
+curl -fsSL https://deb.nodesource.com/setup_14.x | sudo -E bash -
+sudo apt install nodejs -y
 
-# On RHEL, enable RHSCL repository for you system:
-$ sudo yum-config-manager --enable rhel-server-rhscl-7-rpms
+sudo apt install g++
 
-# 2. Install the collection:
-$ sudo yum install rh-nodejs12
-
-# 3. Start using software collections:
-$ scl enable rh-nodejs12 bash
+sudo npm install -g node-gyp
+```
