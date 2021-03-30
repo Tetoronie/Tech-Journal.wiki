@@ -16,7 +16,15 @@ On Ubuntu:
 curl -fsSL https://deb.nodesource.com/setup_14.x | sudo -E bash -
 sudo apt install nodejs -y
 
-sudo apt install g++
 
+sudo apt install g++
 sudo npm install -g node-gyp
+sudo apt install argon2
+sudo apt install make
 ```
+
+### Install ZTNCUI
+```
+git clone https://github.com/key-networks/ztncui
+cd ztncui/src
+npm install
