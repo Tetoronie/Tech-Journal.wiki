@@ -28,14 +28,3 @@ After finishing, the host should say it is compliant with the baseline that was 
 
 Baselines can also be attached to the cluster to remediate all hosts at the same time. Because our physical host is also within the same cluster, we will not use this to prevent it from causing any issues.
 
-
-
-## Upgrade vCetner from ISO
-Mount the newly downloaded ISO to a client machine on the same network, Ubuntu works.
-
-Select the VCSA UI installer and choose the linux installer. Select upgrade in the GUI. Follow the prompts in the GUI to install.
-
-
-## Install ESXI from ISO
-
-
