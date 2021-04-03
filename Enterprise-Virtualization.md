@@ -7,3 +7,4 @@
 * [[vMotion]]
 * [[SRM]]
 * [[ESXI/vCenter Upgrade]]
+* [[TrueNAS Decommission]]
