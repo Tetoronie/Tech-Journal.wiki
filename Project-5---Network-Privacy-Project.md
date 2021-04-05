@@ -10,7 +10,6 @@ First, install ZeroTier-One as per the instructions on the [download](https://ww
 curl -s https://install.zerotier.com | sudo bash
 ```
 
-https://github.com/key-networks/ztncui
 
 ### Install dependencies for ZTNCUI
 On Ubuntu:
@@ -47,3 +46,9 @@ The default log is admin:password which will then prompt you to change the passw
 In the top bar, select 'Add Network' and give it a name.
 
 Select 'Easy Setup' in the network to configure IPv4 Addressing, or have it randomly generate a network for you. If needed, you can configure other settings like default routes or DNS. Otherwise, connect a peer to the network by copying the network ID into the GUI on Windows or on linux, use the command `zerotier-cli join {network ID}`.
+
+
+## Refrences
+* https://github.com/key-networks/ztncui
+* https://key-networks.com/ztncui/
+* https://zerotier.com/manual/
