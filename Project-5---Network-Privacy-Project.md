@@ -1,5 +1,5 @@
 ## ZeroTier
-ZeroTier is a global peer to peer network.
+ZeroTier is a global peer to peer network. This allows for workstations around the world and behind various layers of NAT and protection to communicate as if they were on a LAN. It is similar to wireguard in that it is quite simple to configure, lightweight and only routes traffic intended for the VPN through the VPN unless configured otherwise. 
 
 
 ### Install your own zero tier network manager
