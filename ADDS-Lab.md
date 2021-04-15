@@ -16,9 +16,16 @@ Move-ADDirectoryServerOperationMasterRole -identity ADFS -OperationMasterRole pd
 * Run `netdom query fsmo` to confirm the move
 
 
-## Create and integrate AD groups into VMWare
+## Create and integrate AD groups into vCenter
 * In Active Directory Users and Computers, go to chris.local, users:
 * Right Click > New Group
 * Make 'VCENTER_ADMIN' and 'VCENTER_READ_ONLY' groups
 * Leave as global security group
 * Add your domain admin user to 'VCENTER_ADMIN' and domain user to 'VCENTER_READ_ONLY'
+
+Make sure the vCenter server DNS name is correct on the DNS and that the time between the DCs and vCenter is synced
+* In the administration menu, navigate to Single Sign on > Configuration > Active Directory Domain
+* Click 'Join AD'
+* Input domain name and credentials
+* After success, navigate to Deployment > System Configuration
+* Reboot node
