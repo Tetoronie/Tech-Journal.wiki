@@ -12,6 +12,10 @@ In Powershell:
 ```
 Move-ADDirectoryServerOperationMasterRole -identity ADFS -OperationMasterRole pdcemulator, ridmaster
 ```
+* Select yes for each role move
+* Run `netdom query fsmo` to confirm the move
+
+
 ## Create and integrate AD groups into VMWare
 * In Active Directory Users and Computers, go to chris.local, users:
 * Right Click > New Group
