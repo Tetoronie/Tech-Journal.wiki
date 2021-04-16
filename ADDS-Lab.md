@@ -29,3 +29,6 @@ Make sure the vCenter server DNS name is correct on the DNS and that the time be
 * Input domain name and credentials
 * After success, navigate to Deployment > System Configuration
 * Reboot node
+
+* Navigate to identity sources tab
+* Click add, set to 'Active Directory' and input domain name
