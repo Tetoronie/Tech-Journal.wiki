@@ -14,6 +14,7 @@ Move-ADDirectoryServerOperationMasterRole -identity ADFS -OperationMasterRole pd
 ```
 * Select yes for each role move
 * Run `netdom query fsmo` to confirm the move
+* Use machine account
 
 
 ## Create and integrate AD groups into vCenter
