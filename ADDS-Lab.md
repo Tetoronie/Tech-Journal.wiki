@@ -33,3 +33,9 @@ Make sure the vCenter server DNS name is correct on the DNS and that the time be
 
 * Navigate to identity sources tab
 * Click add, set to 'Active Directory' and input domain name
+* Go to 'Global Permissions' below 'Access Control'
+* Click '+' to add group
+* Search domain (chris.local)
+* Search for groups and set to appropriate role
+* 'VCENTER_READ_ONLY' = read-only
+* 'VCENTER_ADMIN' = Administrator
