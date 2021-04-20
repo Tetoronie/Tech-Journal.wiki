@@ -12,6 +12,7 @@
 * Apply and finish
 
 **AutoEnroll**
+
 Open group policy on the domain controller. Create a new group policy for auto enrollment.
 * Edit the group policy
 * Navigate to Computer Configuration > Policies > Windows Settings > Security Settings > Public Key Policies
@@ -22,3 +23,9 @@ Open group policy on the domain controller. Create a new group policy for auto e
 
 
 Check back in the Certificate Authority. Certificates should be auto issued under "Issues Certificates"
+
+## Federated Services
+* Install the Active Directory Federation Services role
+* Configure after install
+* Create First federation server
+* Sign in using a service account
