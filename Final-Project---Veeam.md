@@ -1,3 +1,5 @@
+![](https://github.com/Tetoronie/Tech-Journal/blob/master/EnterpriseVirtualization/Veeam/Veeam%20Diagram.png)
+
 ## Connecting vSphere
 Veeam connects to a vCenter server or vSphere Hypervisor(ESXi) to be able to see all of the inventory and be able to interact with them.
 * Navigate to Inventory in the bottom left
