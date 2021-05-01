@@ -1,4 +1,7 @@
+# Overview
+Veeam Backup & Replication is a backup solution that is quite closely integrated with vCenter and HyperV virtualization environments. The software provides the standard function of backing up hosts and restoring them, on a schedule if needed. It also includes replication and failover plan features. These two features work together to reduce downtime. The failover plans create exact replicas of their original VMs to take the place of the original VM in the case of outage. For more complex and mature environments, Veeam also supports a handful of vendor specific storage solutions, as well as remote backup repositories and backup proxies.
 
+Veeam Backup & Replication is a good solution for highly virtualized environments, with a simple interface and simple configuration. It proves a good solution for reducing both down time and data loss for organizations. 
 # Infrastructure diagram
 ![](https://github.com/Tetoronie/Tech-Journal/blob/master/EnterpriseVirtualization/Veeam/Veeam%20Diagram.png)
 # Installation & Configuration
