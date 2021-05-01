@@ -1,4 +1,20 @@
+
+# Infrastructure diagram
 ![](https://github.com/Tetoronie/Tech-Journal/blob/master/EnterpriseVirtualization/Veeam/Veeam%20Diagram.png)
+# Installation & Configuration
+## Installation
+Installation is pretty straightforward and simple with the install wizard. Veeam only supports running on Windows and Windows server. For best results it should be installed on a domain bound Windows Server. 
+* Open the installed and select the Install button on the left
+* On the next pages, accept the license agreement and provide your license file
+* We choose and review the components we want(Backup & Replication, Backup Catalog, Backup & Replication Console)
+* On the next page, the setup wizard will check for any missing software requirements. If any are missing, the provided install button will help satisfy these requirements
+* On the next page, specify a account/user to run Veeam. The local account is recommended and any accounts used must have administrator privileges on the host where Veeam is installed
+* Specify a SQL server to be used by Veeam. We can install a local SQL server for this setup.
+* We leave the port configurations as default, unless they conflict with any already in use ports.
+* Leave the data location settings as default
+* Next we verify and proceed to installation
+
+
 
 ## Connecting vSphere
 Veeam connects to a vCenter server or vSphere Hypervisor(ESXi) to be able to see all of the inventory and be able to interact with them.
@@ -32,3 +48,39 @@ Creating a failover plan:
 * On the next page, select Add VM From Infrastructure. Choose as many VMs you want to be in the plan. Click Add.
 * You can reorder the Failover plan with the up and down buttons near the bottom. Delays can also be set with the Set Delay button.
 * Apply and finish.
+
+### Replica Jobs
+For a failover plan to work, the target VMs need to have previous replicas. Replicas in Veeam are different than backups. They are a full copy of the target VM using the same disk space and everything, whereas backups use compression and deduplication to reduce size and return to a previous point in time. Replicas will occasionally sync with their parent VM keeping the data up to date and current. Replicas are primarily for the purpose of reducing downtime in the event of disaster, simply booting up the replica which should be up to date of the failed VM and taking its position for a time.
+* In the Home menu of Veeam, select Replication Job along the top bar, and Virtual Machine
+* Set a name and description, there are a couple of checkboxes here that we don't really need for this project
+* On the next page, add the VMs to be replicated, these should be the VMs set for the failover plan, or any VMs you plan to add to a failover plan
+* * There is an option to instead replicate VMs from their backups instead of current state, but this makes the failover less effective
+* Next page, choose the host/cluster, resource pool, and datastore.
+* We can set the repository for replica metadata on the next page. The replica restore points are just VMWare snapshots, used in case the latest version of the replica is failing, a previous restore point can be used
+* Leave the Data Transfer and Guest Processing pages default, we do not need them for this setup
+* Next we can set a schedule. The schedule is important for the replica job so that the replicas stay sync and up to date with the parents, allowing for better failover.
+* Finish and apply
+
+### Failing over
+Failover plans can be scheduled or started manually. Veeam does not natively support automatic failover for situations like unexpected downtime. Once the failover plan is started, veeam will start up any replicas attached. It will not touch their parents, so these should manually be shutdown or disconnected to prevent conflicts and IP overlap. 
+
+After failover, there are three options: Failback, Undo failover and Permanent failover.
+
+Failback will return to the original VM and write any changes from the replica to the original production VM and then powering off the replica VM.
+
+Undo failover will return to the original VM without saving any changes and powering off the replica VM.
+
+Permanent failover will make the replica the new production VM.
+
+## Backup Jobs
+Backup jobs are much simpler and work as any standard backup. The compressed backup is stored in the backup repository and can be restored by Veeam.
+* On the Home scree, select Backup Job, Virtual Machine
+* Set a name and description
+* On the next page, select all VMs to be included in the backup job
+* On the storage page, you can set retention policies, backup repository and other settings. I selected my added fileserver and left everything else default
+* Guest processing allows for you to configure applications and the OS for backups. Skip this
+* Schedule can be set to periodically take backups
+* Apply and finish
+* * Check 'Run the job when I click finish' to start it automatically
+
+
