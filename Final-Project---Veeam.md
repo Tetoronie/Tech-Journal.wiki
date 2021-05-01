@@ -57,7 +57,7 @@ For a failover plan to work, the target VMs need to have previous replicas. Repl
 * In the Home menu of Veeam, select Replication Job along the top bar, and Virtual Machine
 * Set a name and description, there are a couple of checkboxes here that we don't really need for this project
 * On the next page, add the VMs to be replicated, these should be the VMs set for the failover plan, or any VMs you plan to add to a failover plan
-* * There is an option to instead replicate VMs from their backups instead of current state, but this makes the failover less effective
+    * There is an option to instead replicate VMs from their backups instead of current state, but this makes the failover less effective
 * Next page, choose the host/cluster, resource pool, and datastore.
 * We can set the repository for replica metadata on the next page. The replica restore points are just VMWare snapshots, used in case the latest version of the replica is failing, a previous restore point can be used
 * Leave the Data Transfer and Guest Processing pages default, we do not need them for this setup
@@ -84,6 +84,6 @@ Backup jobs are much simpler and work as any standard backup. The compressed bac
 * Guest processing allows for you to configure applications and the OS for backups. Skip this
 * Schedule can be set to periodically take backups
 * Apply and finish
-* * Check 'Run the job when I click finish' to start it automatically
+    * Check 'Run the job when I click finish' to start it automatically
 
 
